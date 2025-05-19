@@ -1,0 +1,4 @@
+- `main` 브랜치
+- `develop` 브랜치
+- `supporting` 브랜치
+  - `feature` 브랜치
